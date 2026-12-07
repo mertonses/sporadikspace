@@ -15,28 +15,28 @@ draft: false
 status: "published"
 ---
 
-Deyrizor'da evden firar ettiğim o gece<br>
-Çekilmişti Fırat'ın suları, bunu fark ettim<br>
-Ne vakit, sualine el-cevab: <br>
-It was, or was it, twenty fourteen<br>
-Ve sokaklarda idim ben sinsice<br>
-Evvelki sabah duvara nakşettiğim otoportreyi fotoğraflamaktı niyetim
+Fırat’ın sularının çekildiği gece<br>
+Deyrizor’daki mahpusevimden firar ettim.<br>
+Yalınayak sokakları arşınlarken sinsice,<br>
+Duvarlara adımı kazımaktı niyetim.
 
-"<i>I am being punished by Him!</i>", I thought, as I was being sneaky<br>
-Beyaza büründü nevzuhur hiçlik birden, and vast, vast it was<br>
-Seçtim farlarından: boyası tirfillenmiş eski bir Suzuki<br>
-Derken kavradı beni kolumdan, selefi bir ikonoklast
+Derken, bir Selefî ikonoklast yakaladı beni kolumdan.<br>
+Doğruymuş meğer, geceler hem gebe<br>
+Hem de mesul doğurduklarından.<br>
+İkonoklast sual eyledi bana:<br>
+Neydi muradım şehrin duvarlarından?<br>
 
-Niçin, sualine el-cevab: <br>
-Gecenin mehtabında basmaktı deklanşöre, berrak tasarı zihnimdeki<br>
-Ki diyebilsin insanlar yıkımın ötesindeki, "<i>Here was the man!</i>" <br>
-Ki kavuşsun ebedîyete silüetim, insanı gibi fâni olan şehrin duvarlarındaki<br>
-Ki bilinsin, sığındım sanatın kubbesine, göklerin yerleri küle çeviren yağmuru dinmezken
+Bilinsin, ey ikonoklast, bâki kalacak silüetim<br>
+Ahalisi kadar fâni bu şehrin duvarlarında.<br>
+Sanatın kubbesi altında mahfuzdur kemiğim, etim,<br>
+Semânın yeryüzünü küle boğan sağanağında.<br>
 
-Ey Öte Dünya'dan okuyan! It is a farewell!<br>
-Nedir eden cereyan, sualine el-cevab: <br>
-Yerküre zifirî siyah, vâki oldu vakt-i mahşer<br>
-Olunca cebre teslim naçizane bedenim, kesildi deveran-ı dem bir an<br>
-"<i>Bir Mürtedin Otoportresi</i>", imza: <i>Islamic State</i><br>
-Kerpiç duvarda emaneten duran akrilikten verildi ferman<br>
-It was a farewell! Your humblest servant, <i>a beheaded apostate</i>
+Ey öte dünyadan okuyan!<br>
+Yerküre zifirî siyah, gelip çattı vakt-i mahşer.<br>
+Cebre teslim olunca naçizane bedenim,<br>
+Bir anlığına durdu deveran-ı dem.<br>
+Kerpiç duvara emanet akrilikten çıktı ferman:<br>
+<i>Bir Mürtedin Otoportresi</i>, imza: Devletü'l-İslâm.<br>
+
+Âciz hizmetkârınız,<br>
+Başsız kalmış bir mürted.
