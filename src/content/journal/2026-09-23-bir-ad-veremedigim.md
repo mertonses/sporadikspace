@@ -40,4 +40,4 @@ Yükseklerden düşüyor ve tutanı olmuyorsa,<br>
 Vicdanımın azabına teslim, olurdum ona kol kanat ve pinhan bir nefer.
 <br><br>
 Bil, ey Hakikat Nazırı, budur benim tezatım:<br>
-Yaratmaksa kudretim, yarattığıma ben muhtacım.
+Yaratmaksa kudretim, yarattığıma muhtacım.
