@@ -1,7 +1,7 @@
 ---
-title: "Yaratıcının Zaafı"
+title: "Müstakbel Mahlûk"
 date: "2026-09-23"
-description: ""
+description: "Vizörümde beliren asimetrik yüzlerden"
 coverImage: "/images/posts/bir-ad-veremedigim/cover.jpg"
 coverFocusX: 0
 coverFocusY: 0
