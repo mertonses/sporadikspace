@@ -1,5 +1,5 @@
 ---
-title: "Uyanın Komşular!"
+title: "Mahşerin İcra Memurları"
 date: "2026-10-08"
 description: "Komşular uyanın! Ruhların cevherinden çalmışlar."
 coverImage: "/images/posts/uyan-n-komsular/cover.jpg"
