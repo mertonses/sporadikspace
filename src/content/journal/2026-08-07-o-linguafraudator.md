@@ -24,7 +24,7 @@ Mr. Prosecutor! The words are getting away!<br>
 Oh, dear sir! You weren't meant to look that way!
 <br><br>
 Belki bir hiciv, belki şiir, perhaps some prose,<br>
-Cliché, banal — who cares, who knows?<br>
+Cliché, banal... Who cares, who knows?<br>
 Twist it, trip it, O merry Prose-cutor!<br>
 Vive la fraude, vive le Linguafraudator!
 <br><br>
