@@ -14,28 +14,27 @@ draft: false
 status: "published"
 ---
 
-İdrak! Gün ışığı zebra perdelerden ediyordu buyur içeri<br>
-Yerimdeydim, sıfatım, sıfatım öteden belli<br>
-Gözüme ilişen, yerlerinde jandarmalar, erleri<br>
-Ve onparmak yazan meşhur zabıt kâtibi, F klavyeli
-
-Tarafımdan hakikate bir reddiye, tam vakti<br>
-Soracaktım ona ki, çekindim ilkin<br>
-Sahi, kâtibin gözleri neden katran rengi?<br>
-Ki ona soracaktım, boyun eğdim çelişmezlik yasasına lakin
-
-Teyakkuz! Sanığa sorulduysa, niçin ben dile geldim?<br>
-Dile geldim ve etrafa döküldü sözcüklerim<br>
-Ne meşum gün, Bay Hâkim, hem kâtip hem sanık bendim<br>
-Vakt-i hüküm, evet! Bir katilin elleri ellerim
-
-Fecr-i kâzib, yanıldım ve sandım vakit tan<br>
-Hükmüm meçhul, beklentiler içinde idim ve bir iz<br>
-Düşünülecek diye beklerken, gereği düşünülmüştü çoktan<br>
-<i>A felon of himself</i>, I shall be declared, <i>he is</i>
-
-Reddiye! İkinci bir şans hakkımdır, demek isterdim Bay Hâkim<br>
-Küllerimden yeniden oluma yükümlüyüm bir ikindi vakti<br>
-Mahkûm isem şayet, ne hakla, bu cüret ne ve bu, bunlar kim<br>
-Tahammülümün suları çekilmişken salondaki yansıma dahi<br>
-<i>Söylesene Boriska</i>, çanlar gene çalacak mı dersin?
+İdrak! Gün ışığı zebra perdelerden süzülüyordu içeri,<br>
+Yerimdeydim, sıfatım öteden beri belli.<br>
+Gözüme ilişti jandarmanın nöbetteki erleri,<br>
+Bir de on parmak yazan zabıt kâtibi, F klavyeli.
+<br><br>
+Hakikate itiraz etmenin tam vakti!<br>
+Bir sual edecektim, çekindim ilkin:<br>
+Sahi, kâtibin gözleri niçin katran rengi?<br>
+Çelişmezlik yasasına boyun eğdim lakin.
+<br><br>
+Teyakkuz! Sanığa sorulduysa niçin dile geldim?<br>
+Ağzımdan döküldü zapt edemediğim sözcüklerim.<br>
+Ne meşum gün! Hem kâtip hem sanık bendim.<br>
+Vakt-i hüküm! Bir katile aitmiş ellerim.
+<br><br>
+Fecr-i kâzib! Yanıldım, sandım ki söken tan.<br>
+Ne müdafaa muteber ne de nedametim.<br>
+Gereği düşünülecek derken hüküm verilmiş çoktan:<br>
+Nefsime karşı işlediğim cürümden mahkûmum, Bay Hâkim!
+<br><br>
+Reddiye! Küllerimden doğmak değil midir hakkım benim?<br>
+Bir çan dökmeli, bozmalı sükûtunu mahşerin.<br>
+Yıktığım mâbedi yeniden inşa edemez miyim?<br>
+Söylesene Boriska, çanlar gene çalacak mı dersin?
