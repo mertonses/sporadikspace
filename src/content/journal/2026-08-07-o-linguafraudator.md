@@ -1,5 +1,5 @@
 ---
-title: "O' Linguafraudator"
+title: "Ding-Dong, Sing-Song"
 date: "2026-08-07"
 description: "O' Linguafraudator! Sakın kalemin düşmesin elden."
 coverImage: "/images/posts/linguafraudator/1.jpg"
@@ -13,17 +13,22 @@ draft: false
 status: "published"
 ---
 
-À la lingua franca, emsalleri beynelmilel,<br>
-Fâni satırlar seyyahı, Dil Cambazı namıdiğer.<br>
-O' Linguafraudator! Sakın kalemin düşmesin elden,<br>
-Keep hold of it! Yegâne melcein lisan-ı hiyel.
+Lingua franca, lingua falsa, bir cambaz beynelmilel,<br>
+Kaleminde binbir hüner, lisanında binbir hiyel.<br>
+O' Linguafraudator! Sakın düşürme kalemini elden,<br>
+A slip of the tongue, and you're on the run again!
 <br><br>
-Kâtipler nezdinde namın çoktan firari,<br>
-Kim bilir, bu gece derdest ederler mi seni?<br>
+Kâtipler nezdinde namın ezelden firari,<br>
+Derdest edecekler mi bu gece dil cambazını bari?<br>
 Mr. Prosecutor! The words are getting away!<br>
-Oh, sir! You weren't meant to look that way!
+Oh, dear sir! You weren't meant to look that way!
 <br><br>
 Belki bir hiciv, belki şiir, perhaps some prose,<br>
-Cliché, banal; who cares, who knows?<br>
-Twist your tongue, let it go with a clang!<br>
+Cliché, banal — who cares, who knows?<br>
+Twist it, trip it, O merry Prose-cutor!<br>
+Vive la fraude, vive le Linguafraudator!
+<br><br>
+Ding-dong, sing-song, başlasın curcuna!<br>
+Grameri, kaideyi, vezni vur zincire!<br>
+Let the letters dance, let the syllables clang,<br>
 Vive l'harmonica de la langue!
