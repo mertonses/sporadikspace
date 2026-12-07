@@ -1,15 +1,15 @@
 ---
-title: "I'm Still in Lockdown"
+title: "Tecritte Bir Vakanüvis"
 date: "2026-08-11"
-description: ""
+description: "Sene İsa'dan sonra iki bin yirmi altı ve ben hâlâ tecritteyim."
 coverImage: "/images/posts/im-still-in-lockdown/1.jpg"
 coverFocusX: 0
 coverFocusY: 0
 tags:
-  - lockdown
-  - stillinlockdown
-  - globe
-  - denemeler
+  - deneme
+  - dünya
+  - kurgu
+  - politika
 draft: false
 status: "published"
 ---
