@@ -6,16 +6,9 @@ coverImage: "/images/posts/lujin-savunmas/cover.jpg"
 coverFocusX: 0
 coverFocusY: 0
 tags:
-  - deneme
-  - notlar
-  - gözlem
   - nabokov
-  - lujin
-  - lolita
-  - yazın
   - edebiyat
-  - prose
-  - nesir
+  - eleştiri
 draft: false
 status: "published"
 ---
